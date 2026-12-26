@@ -1,1 +1,1 @@
-{"name":"LBL Running Dashboard","short_name":"LBL","start_url":"./","display":"standalone","background_color":"#eef3f2","theme_color":"#103d42","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{"name":"LBL Adaptive Training","short_name":"LBL","start_url":"./","scope":"./","display":"standalone","background_color":"#edf3ef","theme_color":"#123f3b","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
